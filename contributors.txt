@@ -3,3 +3,4 @@ karpathy
 geohot
 dhh
 mojombo
+mitchellh
