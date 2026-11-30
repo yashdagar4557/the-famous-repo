@@ -10,3 +10,4 @@ rauchg
 vbuterin
 pjhyett
 nat
+BrendanEich
