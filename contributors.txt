@@ -14,3 +14,4 @@ BrendanEich
 tobi
 ashtom
 gdb
+amasad
