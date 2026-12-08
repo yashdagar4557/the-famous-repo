@@ -17,3 +17,4 @@ gdb
 amasad
 pc
 m
+init
